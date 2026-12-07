@@ -1,0 +1,14 @@
+{
+  "versionCode": 16,
+  "versionName": "1.4.4.1",
+  "apkUrl": "https://github.com/agoy507/OBD2_AssistantServer/releases/download/v1.4.4.1/obd2-assistant-1.4.4.1-release.apk",
+  "fileSizeBytes": 4519475,
+  "sha256": "7ac40bc5482d220767794849c5f546180083e6dab91f97f12163ec56a51e597e",
+  "mandatory": false,
+  "releasedAt": "2026-12-06",
+  "changelog": [
+    "Di atas base Bluetooth 1.4.4 (auto-aktifkan BT OS, warmup discovery wake/retry, dan tombol Setelan Bluetooth), menggunakan versionCode 16 agar menimpa 1.4.4 maupun 1.4.5",
+    "Jarum takometer GAUGE lebih halus dengan TachometerSampleBuffer (ring buffer 8 sampel adaptif 65-220 ms + interpolasi Fritsch-Carlson Monotone Cubic Hermite tanpa overshoot), pegas lembut 8.5 rad/s dalam satu loop VSync permanen LaunchedEffect(Unit), dan cache dial ImageBitmap",
+    "Streaming RPM lebih rapat & rata di ELM327 Bluetooth: sisipkan PID 0x0C setiap 2 PID lain (interleaveRpmPids), pecah burst PID ekstra jadi 1 per 8 siklus, dan emit langsung balasan RPM dengan jam monotonik rpmMonoMs via onFastSample"
+  ]
+}
