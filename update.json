@@ -1,14 +1,14 @@
 {
-  "versionCode": 16,
-  "versionName": "1.4.4.1",
-  "apkUrl": "https://github.com/agoy507/OBD2_AssistantServer/releases/download/v1.4.4.1/obd2-assistant-1.4.4.1-release.apk",
-  "fileSizeBytes": 4519475,
-  "sha256": "7ac40bc5482d220767794849c5f546180083e6dab91f97f12163ec56a51e597e",
+  "versionCode": 17,
+  "versionName": "1.4.4.2",
+  "apkUrl": "https://github.com/agoy507/OBD2_AssistantServer/releases/download/v1.4.4.2/obd2-assistant-1.4.4.2-release.apk",
+  "fileSizeBytes": 4624323,
+  "sha256": "8f362d20f71fef63dd80d1e7a0202fd1841bfb15f4c3c41b70b74fb7ad461a14",
   "mandatory": false,
-  "releasedAt": "2026-12-06",
+  "releasedAt": "2026-12-08",
   "changelog": [
-    "Di atas base Bluetooth 1.4.4 (auto-aktifkan BT OS, warmup discovery wake/retry, dan tombol Setelan Bluetooth), menggunakan versionCode 16 agar menimpa 1.4.4 maupun 1.4.5",
-    "Jarum takometer GAUGE lebih halus dengan TachometerSampleBuffer (ring buffer 8 sampel adaptif 65-220 ms + interpolasi Fritsch-Carlson Monotone Cubic Hermite tanpa overshoot), pegas lembut 8.5 rad/s dalam satu loop VSync permanen LaunchedEffect(Unit), dan cache dial ImageBitmap",
-    "Streaming RPM lebih rapat & rata di ELM327 Bluetooth: sisipkan PID 0x0C setiap 2 PID lain (interleaveRpmPids), pecah burst PID ekstra jadi 1 per 8 siklus, dan emit langsung balasan RPM dengan jam monotonik rpmMonoMs via onFastSample"
+    "Pembersihan pemicu false-positive Google Play Protect (#1 & #2): lepas obfuscation -repackageclasses 'o', hapus dekoder XOR URL SecureStrings, matikan cleartext HTTP (usesCleartextTraffic=false + network_security_config.xml), dan hapus total BIND_NOTIFICATION_LISTENER_SERVICE (MediaListenerService)",
+    "Migrasi server auto-update ke GitHub publik (OBD2_AssistantServer) lengkap dengan migrasi otomatis URL lama files.agoy507.my.id di SettingsStore",
+    "Mempertahankan penuh seluruh fitur inti OBD2 (base Bluetooth 1.4.4 + dial GAUGE smooth 1.4.4.1), pemutar musik bawaan, Mini-Map GPS, Floating Trip Pill, Garasi, Backup Lokal, dan auto-update 1-tap"
   ]
 }
