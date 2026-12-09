@@ -1,0 +1,16 @@
+{
+  "versionCode": 18,
+  "versionName": "1.4.4.3",
+  "apkUrl": "https://github.com/agoy507/OBD2_AssistantServer/releases/download/v1.4.4.3/obd2-assistant-pro-1.4.4.3-release.apk",
+  "fileSizeBytes": 4576459,
+  "sha256": "b58b5c31ca099c3a0ba1fce01d248e6ca75ed00affb873ed17e0fa983cf87918",
+  "mandatory": false,
+  "releasedAt": "2026-12-09",
+  "changelog": [
+    "Varian Pro (com.obd2assistant.pro / OBD2 Assistant Pro): memulihkan BIND_NOTIFICATION_LISTENER_SERVICE (Bridge Spotify/YT Music, turn-by-turn Google Maps/Waze/OsmAnd di Mini-Map, Floating Pill, & dashboard) beserta proteksi XOR & R8 penuh",
+    "1-Tap Medical Check-Up Mesin 60 Detik (rapor nilai A-D) + Monitor Kesehatan Aki & Alternator 12V + Kamus DTC & Indikator Dasbor offline serta Saran Pindah Gigi Manual (Naik/Turun Gigi)",
+    "Mini-Map mode ARAH (Heading-Up) + jejak rute GPS, 4 pintasan cepat sekitar saya (SPBU, Bengkel, Rest Area, Masjid), Cuaca Open-Meteo, & Tema/Night Dimmer otomatis matahari GPS",
+    "Garasi: Grafik Tren & Lab Perbandingan Oktan/Merek BBM, Biaya Operasional Gabungan (BBM + Servis & Rp/km), Eco Driving Score 0-100, Rekap Bulanan/Hapus Trip, & Pengingat STNK/SIM + Ganjil-Genap",
+    "Musik: 10 Preset Radio Streaming HTTPS Indonesia Auto-Reconnect + Auto-Pause & Auto-Resume mengikuti OBD2"
+  ]
+}
