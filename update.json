@@ -1,14 +1,16 @@
 {
-  "versionCode": 17,
-  "versionName": "1.4.4.2",
-  "apkUrl": "https://github.com/agoy507/OBD2_AssistantServer/releases/download/v1.4.4.2/obd2-assistant-1.4.4.2-release.apk",
-  "fileSizeBytes": 4624323,
-  "sha256": "8f362d20f71fef63dd80d1e7a0202fd1841bfb15f4c3c41b70b74fb7ad461a14",
+  "versionCode": 18,
+  "versionName": "1.4.4.3",
+  "apkUrl": "https://github.com/agoy507/OBD2_AssistantServer/releases/download/v1.4.4.3/obd2-assistant-1.4.4.3-release.apk",
+  "fileSizeBytes": 4683515,
+  "sha256": "4b61c1d3a7b550dac38b092f2fa982a9a032359214de349d4977a28c4bb93dcd",
   "mandatory": false,
-  "releasedAt": "2026-12-08",
+  "releasedAt": "2026-12-09",
   "changelog": [
-    "Pembersihan pemicu false-positive Google Play Protect (#1 & #2): lepas obfuscation -repackageclasses 'o', hapus dekoder XOR URL SecureStrings, matikan cleartext HTTP (usesCleartextTraffic=false + network_security_config.xml), dan hapus total BIND_NOTIFICATION_LISTENER_SERVICE (MediaListenerService)",
-    "Migrasi server auto-update ke GitHub publik (OBD2_AssistantServer) lengkap dengan migrasi otomatis URL lama files.agoy507.my.id di SettingsStore",
-    "Mempertahankan penuh seluruh fitur inti OBD2 (base Bluetooth 1.4.4 + dial GAUGE smooth 1.4.4.1), pemutar musik bawaan, Mini-Map GPS, Floating Trip Pill, Garasi, Backup Lokal, dan auto-update 1-tap"
+    "1-Tap Medical Check-Up Mesin 60 Detik (rapor nilai A-D, kestabilan idle RPM, fuel trim, suhu ECT, aki, & DTC) + Monitor Kesehatan Aki & Alternator 12V di OBD2 -> Diagnostik",
+    "Kamus Kode DTC & Panduan 10 Lampu Indikator Dasbor offline (dapat dicari tanpa dongle terpasang) serta Saran Pindah Gigi Manual (Naik/Turun Gigi) di COCKPIT dan GAUGE",
+    "Mini-Map mode ARAH (Heading-Up) + garis jejak rute GPS, 4 pintasan cepat sekitar saya (SPBU, Bengkel, Rest Area, Masjid), Info Cuaca & Prakiraan Hujan 3 Jam (Open-Meteo), serta Tema/Night Dimmer otomatis mengikuti matahari GPS",
+    "Garasi: Grafik Tren & Lab Perbandingan Oktan/Merek BBM (Pertalite/Pertamax/Shell/BP/Vivo), Biaya Operasional Gabungan (BBM + Servis & Rp/km), Eco Driving Score 0-100, Rekap Bulanan & Hapus Satuan Perjalanan, serta Pengingat STNK/SIM + Ganjil-Genap",
+    "Musik: 10 Preset Radio Streaming HTTPS Indonesia dengan Smart Auto-Reconnect + Auto-Pause & Auto-Resume mengikuti koneksi OBD2 (tetap Play Protect Clean di com.obd2assistant.app)"
   ]
 }
